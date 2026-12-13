@@ -50,14 +50,14 @@ A command-line To-Do List application developed using Python.
 3. Open the terminal.
 4. Run:
 
-   python todo.py
-   Number Guessing Game
+## python todo.py
+## Number Guessing Game
 
-Description
+# Description
 
 This is a simple Python game where the computer generates a random number between 1 and 100. The user has to guess the correct number.
 
-Features
+# Features
 
 - Generates a random number.
 - Gives hints like Too High or Too Low.
@@ -65,12 +65,12 @@ Features
 - Allows multiple rounds of playing.
 - Handles invalid inputs.
 
-Technologies Used
+# Technologies Used
 
 - Python
 - VS Code
 
-Concepts Used
+# Concepts Used
 
 - Variables
 - Functions
@@ -79,22 +79,22 @@ Concepts Used
 - Random Module
 - Try-Except
 
-How to Run
+# How to Run
 
 1. Install Python.
 2. Open the project in VS Code.
 3. Run "guessing_game.py".
 4. Enter your guess and follow the hints.
 
-Learning Outcome
+# Learning Outcome
 
 Learned Python basics, functions, loops, conditional statements, random number generation, and exception handling.
 
-Internship Task
+# Internship Task
 
-Task 3 – Number Guessing Game
+## Task 3 – Number Guessing Game
 
-Organization: CodeOrbit Tech
+
    
 
 ### Project Files
