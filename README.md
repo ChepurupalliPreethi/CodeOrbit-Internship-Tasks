@@ -27,3 +27,33 @@ that performs basic arithmetic operations.
 
 ## GitHub Repository Link
 Paste your GitHub repository URL here.
+## Task 2: To-Do List CLI App
+
+### Project Description
+A command-line To-Do List application developed using Python.
+
+### Technologies Used
+- Python 3
+- Visual Studio Code
+
+### Features
+- Add new tasks
+- View all tasks
+- Remove tasks
+- Display numbered task list
+- Handle invalid inputs
+- Organized using functions
+
+### How to Run
+1. Install Python 3.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run:
+
+   python todo.py
+
+### Project Files
+- calculator.py - Task 1
+- todo.py - Task 2
+- README.md - Project documentation
+-
